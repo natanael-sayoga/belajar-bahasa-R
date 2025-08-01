@@ -1,0 +1,16 @@
+Download the R programming language:
+https://cran.r-project.org/           -> then setup its path environment variable
+
+Download the IDE:
+https://posit.co/download/rstudio-desktop/
+
+to check if R is running on your windows system:
+-> open cmd
+-> type 'R'
+-> if R is installed correctly, then R's prompt will appears
+-> quit by typing 'q()'
+
+set up R Studio:
+-> open the IDE
+-> choose previously installed R version, this can be done by selecting:
+   "Choose a specific version of R" and then select your desired version that is already being installed previously
